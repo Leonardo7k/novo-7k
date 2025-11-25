@@ -1,11 +1,11 @@
 /*Variaveis Globais*/
 :root{
     /*cores Principais*/
-    --color-bg: #c6c1b9;
-    --color-text: #e6e6e6;
-    --color-primary: #0f0;
-    --color-hover-text: #fff;
-    --color-header-bg: #111;
+    --color-bg: hsl(0, 0%, 0%);
+    --color-text: #ffffff;
+    --color-primary: rgb(90, 57, 125);
+    --color-hover-text: #ffffff;
+    --color-header-bg: #000000;
 
     /*bordas e sombrar*/
     --border-radius: 8px;
@@ -47,3 +47,83 @@ header{
     z-index: 1000;
 }
 
+.logo{
+    display: flex;
+    text-align: center;
+    gap: 10px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--color-primary);
+    text-shadow: var(--text-glow);
+    border: 2px solid var(--color-primary);
+    border-radius: var(--border-radius);
+    padding: 5px 10px;
+    box-shadow: var(--shadow-intense);
+    
+}
+
+.logo img{
+    height: 100px;
+    width: auto;
+    border-radius: var(--border-radius);
+}
+
+.nav-links a {
+    margin: 0 20 px;
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: var(--text-glow);
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: var(--color-hover-text);
+    text-shadow: 0 0  12px var(--color-primary);
+}
+
+.header-controls {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.header-controls input,
+.header-controls select {
+    padding: 6px 10px;
+    border: 1px solid var(--color-primary);
+    border-radius: var(--border-radius);
+    background-color: transparent;
+    color: var(--color-primary);
+    outline: none;
+    text-shadow: var(--text-glow);
+    transition: 0.3s;
+}
+
+.header-controls input::placeholder{
+    color: var(--color-primary);
+    opacity: 0.7;
+}
+
+.header-controls input::focus{
+    box-shadow: var(--shadow-soft);
+}
+
+button{
+    background-color: var(--color-text);
+    color: var(--color-bg);
+    font-size: 1.2rem;
+    padding: 6px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    box-shadow: var(--shadow-intense);
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-soft);
+}
